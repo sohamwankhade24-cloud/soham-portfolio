@@ -70,6 +70,28 @@ export function Education() {
                     ))}
                   </ul>
 
+                  {entry.certificateImage && (
+                    <div className="mt-4">
+                      <a
+                        href={entry.certificateImage}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="group block overflow-hidden rounded-xl border border-violet-400/30 bg-slate-900/60 transition-all duration-300 hover:border-violet-400/60 hover:shadow-[0_0_28px_rgba(139,92,246,0.22)]"
+                        aria-label="View WorldQuant BRAIN Gold Certificate"
+                      >
+                        <img
+                          src={entry.certificateImage}
+                          alt="WorldQuant BRAIN Gold Certificate"
+                          className="w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
+                          loading="lazy"
+                        />
+                        <p className="border-t border-violet-400/20 bg-violet-900/20 py-2 text-center font-mono text-[11px] text-violet-300">
+                          🏆 Click to view certificate
+                        </p>
+                      </a>
+                    </div>
+                  )}
+
                   {entry.note && (
                     <p className="mt-3 border-t border-slate-800/80 pt-3 font-mono text-[11px] text-slate-400">
                       Note: {entry.note}

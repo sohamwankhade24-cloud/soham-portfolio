@@ -6,6 +6,7 @@ export interface TimelineEntry {
   period: string;
   details: string[];
   note?: string;
+  certificateImage?: string;
 }
 
 export const TIMELINE_ENTRIES: TimelineEntry[] = [
@@ -31,6 +32,7 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
       'Earned the WorldQuant BRAIN Gold Certificate.',
     ],
     note: 'External verification URL and issue date are omitted until directly provided.',
+    certificateImage: './certificates/worldquant-brain-gold.jpg',
   },
   {
     id: 'ach-sai-oss',
