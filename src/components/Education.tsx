@@ -71,23 +71,33 @@ export function Education() {
                   </ul>
 
                   {entry.certificateImage && (
-                    <div className="mt-4">
+                    <div className="mt-4 flex flex-col items-start gap-3 sm:flex-row sm:items-end sm:gap-5">
+                      {/* Compact certificate preview */}
                       <a
                         href={entry.certificateImage}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="group block overflow-hidden rounded-xl border border-violet-400/30 bg-slate-900/60 transition-all duration-300 hover:border-violet-400/60 hover:shadow-[0_0_28px_rgba(139,92,246,0.22)]"
-                        aria-label="View WorldQuant BRAIN Gold Certificate"
+                        aria-label="View WorldQuant BRAIN Gold Certificate full size"
+                        className="group shrink-0 w-full sm:w-[min(100%,480px)] overflow-hidden rounded-xl border border-violet-400/30 bg-slate-900/60 transition-all duration-300 hover:border-violet-400/55 hover:shadow-[0_0_22px_rgba(139,92,246,0.20)]"
                       >
                         <img
                           src={entry.certificateImage}
                           alt="WorldQuant BRAIN Gold Certificate"
-                          className="w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
+                          className="w-full object-contain transition-transform duration-500 group-hover:scale-[1.015]"
                           loading="lazy"
+                          style={{ maxHeight: '260px' }}
                         />
-                        <p className="border-t border-violet-400/20 bg-violet-900/20 py-2 text-center font-mono text-[11px] text-violet-300">
-                          🏆 Click to view certificate
-                        </p>
+                      </a>
+
+                      {/* View Certificate button */}
+                      <a
+                        href={entry.certificateImage}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex shrink-0 items-center gap-2 rounded-lg border border-violet-400/40 bg-violet-500/10 px-4 py-2 font-mono text-xs text-violet-300 transition-all duration-200 hover:border-violet-400/70 hover:bg-violet-500/20 hover:text-violet-100"
+                      >
+                        <svg xmlns="http://www.w3.org/2000/svg" className="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                        View Certificate
                       </a>
                     </div>
                   )}
